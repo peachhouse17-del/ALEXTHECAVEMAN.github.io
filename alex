@@ -1,0 +1,21 @@
+<body style="background-color: orange;" >
+<h1> WELCOME TO ALEX SHARMA PAGE </h1>
+<h2>ABOUT ALEX</h2>
+<p>ALEX IS 24 YEAR OLD. ALEX LIKE PEANUT BUTAAHH</p>
+<H3>ALEX HOBBIES</H>
+<OL>
+    <LI>HUNT</LI>
+    <LI>EAT</LI>
+    <LI>SLEEP</LI>
+</OL>
+<H4>ALEX CONTACT INFORMATION</H4>
+ <P>ALEX LIVE AT 1234 OOK GLOOK WAY. ALEX CAVE MAIL NAME IS PIGGY@GLOOK.GLARF</P>
+ <H5> ALEX FAVORITE WEBSITE</H5>
+ <A href=https://i.pinimg.com/originals/fb/15/a6/fb15a697623c7ffcd91650dedfebd12d.jpg>ALEX FAVORITE WEBSITE</A>
+ <h6>ALEX PHOTO</h6>
+ <img src="alex.jpg" alt="">
+  <img src="lj.jpeg" alt="">
+    <img src="cranberry.jpg" alt="">
+     <img src="lebronicus.jpg" alt="">
+</body>
+</html>
